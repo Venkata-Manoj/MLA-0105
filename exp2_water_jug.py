@@ -10,7 +10,6 @@ GOAL = 2
 
 
 def next_states(state):
-    """Return a list of (next_state, action_name) pairs."""
     a, b = state
     pour_a_to_b = min(a, JUG_B - b)
     pour_b_to_a = min(b, JUG_A - a)

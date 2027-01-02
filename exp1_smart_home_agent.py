@@ -4,7 +4,6 @@ OUTPUT_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "outputs")
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 
 def decide_action(sensor):
-    """Return the best action for the current sensor reading."""
     if sensor["humidity"] > 70:
         return "Turn ON the dehumidifier"
     if not sensor["motion"]:
